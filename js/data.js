@@ -53,7 +53,8 @@ const DATA_CSV = `Updated;Organization;Location;Transport domains;remote operati
 2026-11-19 11:15;Waymo;Michigan, USA;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf
 2026-11-19 11:15;Waymo;Philippines;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf
 2026-11-19 11:15;Aurora;Coppell, Texas, USA;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf
-2026-11-19 11:15;Aurora;Pittsburgh, Pennsylvania, USA;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf`;
+2026-11-19 11:15;Aurora;Pittsburgh, Pennsylvania, USA;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf
+2026-12-01 10:25;May Mobility;Ann Arbor, Michigan;"Road;";"Assisted control;";"Remote operation station/center;";;;;manual entry based on https://www.markey.senate.gov/imo/media/doc/company_responses_to_rao_letter.pdf`;
 
 // ── Location → Country lookup ─────────────────────────────────────────────────
 // Used to derive the "Country" field during location expansion.
@@ -99,6 +100,7 @@ const LOCATION_TO_COUNTRY = {
   "Coppell, Texas, USA":           "USA",
   "Pittsburgh, Pennsylvania, USA": "USA",
   "Philippines":                   "Philippines",
+  "Ann Arbor, Michigan":           "USA",
 };
 
 // ── Pre-computed coordinates ───────────────────────────────────────────────────
@@ -147,4 +149,5 @@ const PRECOMPUTED_COORDS = {
   "Coppell, Texas, USA":           { lat: 32.95457, lon:  -96.98920 },
   "Pittsburgh, Pennsylvania, USA": { lat: 40.44062, lon:  -79.99589 },
   "Philippines":                   { lat: 12.75035, lon:  122.73121 }, // country centre
+  "Ann Arbor, Michigan":           { lat: 42.28083, lon:  -83.74304 },
 };
