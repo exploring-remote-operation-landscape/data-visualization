@@ -215,6 +215,20 @@ header h1 { font-size: 1.15rem; font-weight: 700; text-align: center; flex: 1; }
 }
 .caption { font-size: 0.82rem; color: #777; margin-top: 0.5rem; }
 
+/* ── Contribute banner ───────────────────────────────────────────────────────── */
+.contribute-banner {
+  background: white;
+  border-left: 4px solid #31333f;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  margin-top: 1rem;
+  padding: 0.8rem 1rem;
+}
+.contribute-row { font-size: 0.95rem; font-weight: 600; color: #31333f; margin: 0; }
+.contribute-row a { color: #31333f; white-space: nowrap; }
+.contribute-row a:hover { color: #000; }
+.contribute-contact { font-size: 0.85rem; color: #777; margin: 0.35rem 0 0; overflow-wrap: anywhere; }
+
 /* ── Data table ──────────────────────────────────────────────────────────────── */
 .table-card {
   background: white;
